@@ -1,6 +1,10 @@
 # Additional explanation of RiceProteomeDB
+## 1. User's manual
+To help utilize the RiceProteomeDB web application, a comprehensive user manual is provided within **User’s_manual.pdf** 
+ This manual offers guidelines for researchers on how to use the web application upon their initial access.
 
-## 1. Sample information
+
+## 2. Sample information
 The Sample used in this manual is sourced from the data in the paper https://doi.org/10.1016/j.jprot.2018.04.015.  
 The sample used the Leaves tissue and employed a Label-free approach.  
 
