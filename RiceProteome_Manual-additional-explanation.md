@@ -12,3 +12,16 @@ At https://github.com/dongu7610/Riceproteome, a brief guide is provided on how t
 
 At that location, **1. proteinGroups_2018Y_Rice leaves (MSP1)_Label-free.txt** is the sample covered in the manual.  
 Additionally, there are several more samples available, and their descriptions and sources can be found in the **Sampleinformation.xlsx** file.
+
+## 3. Required column
+In the case of MaxQuant.
+
+
+'Protein IDs','Majority protein IDs','Fasta headers','Number of proteins','Peptides','Unique peptides','Sequence coverage [%]','Mol. weight [kDa]',	'Q-value'	,'Score','Reverse' ,'Potential contaminant','id','Evidence IDs'
+
+
+In the case of Fragpipe(LFQ).
+
+
+
+'Protein','Protein ID','Entry Name','Gene','Protein Length','Coverage','Description'
